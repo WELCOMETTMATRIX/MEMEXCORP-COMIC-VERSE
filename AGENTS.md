@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+<!-- AGENT-MEMORY:BEGIN -->
+- Keep the comic's NFT data separate from presentation; display recorded prices without inventing market values.
+- Use CSS sheet transforms on desktop and a sequential single-page reader on phones so collectible artwork stays readable.
+<!-- AGENT-MEMORY:END -->
