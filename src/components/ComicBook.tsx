@@ -27,7 +27,7 @@ function Panel({ nft, index, near }: { nft: Nft; index: number; near: boolean })
   return (
     <div className="comic-page flex h-full flex-col gap-3 bg-card p-4 text-card-foreground">
       <div className="caption-box font-display">
-        {ch.isStart ? `CHAPTER ${ch.number}: ${ch.title.toUpperCase()}` : narrationFor(index)}
+        {ch.isStart ? `CHAPTER ${ch.number}: ${(ch.title ?? "").toUpperCase()}` : narrationFor(index)}
       </div>
       <div className="panel relative flex-1 overflow-hidden bg-muted">
         {near && (
