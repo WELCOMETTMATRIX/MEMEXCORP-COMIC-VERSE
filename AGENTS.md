@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 <!-- AGENT-MEMORY:BEGIN -->
+- Keep confirmed roadmap dates in a browser-safe data module separate from comic presentation so timeline facts can be tested independently.
 - Keep the comic's NFT data separate from presentation; display recorded prices without inventing market values.
 - Use CSS sheet transforms on desktop and a sequential single-page reader on phones so collectible artwork stays readable.
 - Keep the illustrated world and fictional comic panels in presentation only; original collectible images remain uncropped and original data stays unchanged.
