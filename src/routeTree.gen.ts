@@ -10,33 +10,258 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DappRouteImport } from './routes/dapp'
+import { Route as ApiOpenseaRouteImport } from './routes/api/opensea'
+import { Route as ShopIndexRouteImport } from './routes/shop/index'
+import { Route as ShopAboutUsRouteImport } from './routes/shop/about-us'
+import { Route as ShopMetaversesRouteImport } from './routes/shop/metaverses'
+import { Route as ShopNftDiscountsRouteImport } from './routes/shop/nft-discounts'
+import { Route as ShopNftMarketsRouteImport } from './routes/shop/nft-markets'
+import { Route as ShopStoreRouteImport } from './routes/shop/store'
+import { Route as SiteIndexRouteImport } from './routes/site/index'
+import { Route as SiteAboutRouteImport } from './routes/site/about'
+import { Route as SiteCollectionRouteImport } from './routes/site/collection'
+import { Route as SiteMarketplacesRouteImport } from './routes/site/marketplaces'
+import { Route as SiteMetaverseRouteImport } from './routes/site/metaverse'
+import { Route as SiteRoadmapRouteImport } from './routes/site/roadmap'
+import { Route as SiteStoreRouteImport } from './routes/site/store'
+import { Route as ApiOpenseaNftsRouteImport } from './routes/api/opensea_.nfts'
+import { Route as ApiPrintifyProductsRouteImport } from './routes/api/printify.products'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DappRoute = DappRouteImport.update({
+  id: '/dapp',
+  path: '/dapp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiOpenseaRoute = ApiOpenseaRouteImport.update({
+  id: '/api/opensea',
+  path: '/api/opensea',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopIndexRoute = ShopIndexRouteImport.update({
+  id: '/shop/',
+  path: '/shop/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopAboutUsRoute = ShopAboutUsRouteImport.update({
+  id: '/shop/about-us',
+  path: '/shop/about-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopMetaversesRoute = ShopMetaversesRouteImport.update({
+  id: '/shop/metaverses',
+  path: '/shop/metaverses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopNftDiscountsRoute = ShopNftDiscountsRouteImport.update({
+  id: '/shop/nft-discounts',
+  path: '/shop/nft-discounts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopNftMarketsRoute = ShopNftMarketsRouteImport.update({
+  id: '/shop/nft-markets',
+  path: '/shop/nft-markets',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShopStoreRoute = ShopStoreRouteImport.update({
+  id: '/shop/store',
+  path: '/shop/store',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteIndexRoute = SiteIndexRouteImport.update({
+  id: '/site/',
+  path: '/site/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteAboutRoute = SiteAboutRouteImport.update({
+  id: '/site/about',
+  path: '/site/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteCollectionRoute = SiteCollectionRouteImport.update({
+  id: '/site/collection',
+  path: '/site/collection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteMarketplacesRoute = SiteMarketplacesRouteImport.update({
+  id: '/site/marketplaces',
+  path: '/site/marketplaces',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteMetaverseRoute = SiteMetaverseRouteImport.update({
+  id: '/site/metaverse',
+  path: '/site/metaverse',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteRoadmapRoute = SiteRoadmapRouteImport.update({
+  id: '/site/roadmap',
+  path: '/site/roadmap',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteStoreRoute = SiteStoreRouteImport.update({
+  id: '/site/store',
+  path: '/site/store',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiOpenseaNftsRoute = ApiOpenseaNftsRouteImport.update({
+  id: '/api/opensea_/nfts',
+  path: '/api/opensea/nfts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPrintifyProductsRoute = ApiPrintifyProductsRouteImport.update({
+  id: '/api/printify/products',
+  path: '/api/printify/products',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/dapp': typeof DappRoute
+  '/api/opensea': typeof ApiOpenseaRoute
+  '/shop/about-us': typeof ShopAboutUsRoute
+  '/shop/metaverses': typeof ShopMetaversesRoute
+  '/shop/nft-discounts': typeof ShopNftDiscountsRoute
+  '/shop/nft-markets': typeof ShopNftMarketsRoute
+  '/shop/store': typeof ShopStoreRoute
+  '/site/about': typeof SiteAboutRoute
+  '/site/collection': typeof SiteCollectionRoute
+  '/site/marketplaces': typeof SiteMarketplacesRoute
+  '/site/metaverse': typeof SiteMetaverseRoute
+  '/site/roadmap': typeof SiteRoadmapRoute
+  '/site/store': typeof SiteStoreRoute
+  '/shop/': typeof ShopIndexRoute
+  '/site/': typeof SiteIndexRoute
+  '/api/opensea/nfts': typeof ApiOpenseaNftsRoute
+  '/api/printify/products': typeof ApiPrintifyProductsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/dapp': typeof DappRoute
+  '/api/opensea': typeof ApiOpenseaRoute
+  '/shop/about-us': typeof ShopAboutUsRoute
+  '/shop/metaverses': typeof ShopMetaversesRoute
+  '/shop/nft-discounts': typeof ShopNftDiscountsRoute
+  '/shop/nft-markets': typeof ShopNftMarketsRoute
+  '/shop/store': typeof ShopStoreRoute
+  '/site/about': typeof SiteAboutRoute
+  '/site/collection': typeof SiteCollectionRoute
+  '/site/marketplaces': typeof SiteMarketplacesRoute
+  '/site/metaverse': typeof SiteMetaverseRoute
+  '/site/roadmap': typeof SiteRoadmapRoute
+  '/site/store': typeof SiteStoreRoute
+  '/shop': typeof ShopIndexRoute
+  '/site': typeof SiteIndexRoute
+  '/api/opensea/nfts': typeof ApiOpenseaNftsRoute
+  '/api/printify/products': typeof ApiPrintifyProductsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/dapp': typeof DappRoute
+  '/api/opensea': typeof ApiOpenseaRoute
+  '/shop/about-us': typeof ShopAboutUsRoute
+  '/shop/metaverses': typeof ShopMetaversesRoute
+  '/shop/nft-discounts': typeof ShopNftDiscountsRoute
+  '/shop/nft-markets': typeof ShopNftMarketsRoute
+  '/shop/store': typeof ShopStoreRoute
+  '/site/about': typeof SiteAboutRoute
+  '/site/collection': typeof SiteCollectionRoute
+  '/site/marketplaces': typeof SiteMarketplacesRoute
+  '/site/metaverse': typeof SiteMetaverseRoute
+  '/site/roadmap': typeof SiteRoadmapRoute
+  '/site/store': typeof SiteStoreRoute
+  '/shop/': typeof ShopIndexRoute
+  '/site/': typeof SiteIndexRoute
+  '/api/opensea_/nfts': typeof ApiOpenseaNftsRoute
+  '/api/printify/products': typeof ApiPrintifyProductsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/dapp'
+    | '/api/opensea'
+    | '/shop/about-us'
+    | '/shop/metaverses'
+    | '/shop/nft-discounts'
+    | '/shop/nft-markets'
+    | '/shop/store'
+    | '/site/about'
+    | '/site/collection'
+    | '/site/marketplaces'
+    | '/site/metaverse'
+    | '/site/roadmap'
+    | '/site/store'
+    | '/shop/'
+    | '/site/'
+    | '/api/opensea/nfts'
+    | '/api/printify/products'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/dapp'
+    | '/api/opensea'
+    | '/shop/about-us'
+    | '/shop/metaverses'
+    | '/shop/nft-discounts'
+    | '/shop/nft-markets'
+    | '/shop/store'
+    | '/site/about'
+    | '/site/collection'
+    | '/site/marketplaces'
+    | '/site/metaverse'
+    | '/site/roadmap'
+    | '/site/store'
+    | '/shop'
+    | '/site'
+    | '/api/opensea/nfts'
+    | '/api/printify/products'
+  id:
+    | '__root__'
+    | '/'
+    | '/dapp'
+    | '/api/opensea'
+    | '/shop/about-us'
+    | '/shop/metaverses'
+    | '/shop/nft-discounts'
+    | '/shop/nft-markets'
+    | '/shop/store'
+    | '/site/about'
+    | '/site/collection'
+    | '/site/marketplaces'
+    | '/site/metaverse'
+    | '/site/roadmap'
+    | '/site/store'
+    | '/shop/'
+    | '/site/'
+    | '/api/opensea_/nfts'
+    | '/api/printify/products'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  DappRoute: typeof DappRoute
+  ApiOpenseaRoute: typeof ApiOpenseaRoute
+  ShopAboutUsRoute: typeof ShopAboutUsRoute
+  ShopMetaversesRoute: typeof ShopMetaversesRoute
+  ShopNftDiscountsRoute: typeof ShopNftDiscountsRoute
+  ShopNftMarketsRoute: typeof ShopNftMarketsRoute
+  ShopStoreRoute: typeof ShopStoreRoute
+  SiteAboutRoute: typeof SiteAboutRoute
+  SiteCollectionRoute: typeof SiteCollectionRoute
+  SiteMarketplacesRoute: typeof SiteMarketplacesRoute
+  SiteMetaverseRoute: typeof SiteMetaverseRoute
+  SiteRoadmapRoute: typeof SiteRoadmapRoute
+  SiteStoreRoute: typeof SiteStoreRoute
+  ShopIndexRoute: typeof ShopIndexRoute
+  SiteIndexRoute: typeof SiteIndexRoute
+  ApiOpenseaNftsRoute: typeof ApiOpenseaNftsRoute
+  ApiPrintifyProductsRoute: typeof ApiPrintifyProductsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +273,147 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dapp': {
+      id: '/dapp'
+      path: '/dapp'
+      fullPath: '/dapp'
+      preLoaderRoute: typeof DappRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/opensea': {
+      id: '/api/opensea'
+      path: '/api/opensea'
+      fullPath: '/api/opensea'
+      preLoaderRoute: typeof ApiOpenseaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop/': {
+      id: '/shop/'
+      path: '/shop'
+      fullPath: '/shop/'
+      preLoaderRoute: typeof ShopIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop/about-us': {
+      id: '/shop/about-us'
+      path: '/shop/about-us'
+      fullPath: '/shop/about-us'
+      preLoaderRoute: typeof ShopAboutUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop/metaverses': {
+      id: '/shop/metaverses'
+      path: '/shop/metaverses'
+      fullPath: '/shop/metaverses'
+      preLoaderRoute: typeof ShopMetaversesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop/nft-discounts': {
+      id: '/shop/nft-discounts'
+      path: '/shop/nft-discounts'
+      fullPath: '/shop/nft-discounts'
+      preLoaderRoute: typeof ShopNftDiscountsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop/nft-markets': {
+      id: '/shop/nft-markets'
+      path: '/shop/nft-markets'
+      fullPath: '/shop/nft-markets'
+      preLoaderRoute: typeof ShopNftMarketsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/shop/store': {
+      id: '/shop/store'
+      path: '/shop/store'
+      fullPath: '/shop/store'
+      preLoaderRoute: typeof ShopStoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/': {
+      id: '/site/'
+      path: '/site'
+      fullPath: '/site/'
+      preLoaderRoute: typeof SiteIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/about': {
+      id: '/site/about'
+      path: '/site/about'
+      fullPath: '/site/about'
+      preLoaderRoute: typeof SiteAboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/collection': {
+      id: '/site/collection'
+      path: '/site/collection'
+      fullPath: '/site/collection'
+      preLoaderRoute: typeof SiteCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/marketplaces': {
+      id: '/site/marketplaces'
+      path: '/site/marketplaces'
+      fullPath: '/site/marketplaces'
+      preLoaderRoute: typeof SiteMarketplacesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/metaverse': {
+      id: '/site/metaverse'
+      path: '/site/metaverse'
+      fullPath: '/site/metaverse'
+      preLoaderRoute: typeof SiteMetaverseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/roadmap': {
+      id: '/site/roadmap'
+      path: '/site/roadmap'
+      fullPath: '/site/roadmap'
+      preLoaderRoute: typeof SiteRoadmapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site/store': {
+      id: '/site/store'
+      path: '/site/store'
+      fullPath: '/site/store'
+      preLoaderRoute: typeof SiteStoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/opensea_/nfts': {
+      id: '/api/opensea_/nfts'
+      path: '/api/opensea/nfts'
+      fullPath: '/api/opensea/nfts'
+      preLoaderRoute: typeof ApiOpenseaNftsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/printify/products': {
+      id: '/api/printify/products'
+      path: '/api/printify/products'
+      fullPath: '/api/printify/products'
+      preLoaderRoute: typeof ApiPrintifyProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  DappRoute: DappRoute,
+  ApiOpenseaRoute: ApiOpenseaRoute,
+  ShopAboutUsRoute: ShopAboutUsRoute,
+  ShopMetaversesRoute: ShopMetaversesRoute,
+  ShopNftDiscountsRoute: ShopNftDiscountsRoute,
+  ShopNftMarketsRoute: ShopNftMarketsRoute,
+  ShopStoreRoute: ShopStoreRoute,
+  SiteAboutRoute: SiteAboutRoute,
+  SiteCollectionRoute: SiteCollectionRoute,
+  SiteMarketplacesRoute: SiteMarketplacesRoute,
+  SiteMetaverseRoute: SiteMetaverseRoute,
+  SiteRoadmapRoute: SiteRoadmapRoute,
+  SiteStoreRoute: SiteStoreRoute,
+  ShopIndexRoute: ShopIndexRoute,
+  SiteIndexRoute: SiteIndexRoute,
+  ApiOpenseaNftsRoute: ApiOpenseaNftsRoute,
+  ApiPrintifyProductsRoute: ApiPrintifyProductsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

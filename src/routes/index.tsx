@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ComicBook } from "@/components/ComicBook";
 import { ComicRoadmap } from "@/components/ComicRoadmap";
+import { UniverseNav } from "@/components/UniverseNav";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -21,6 +22,7 @@ function Index() {
     <main className="comic-site min-h-screen">
       <ComicBook />
       <ComicRoadmap />
+      <UniverseNav />
     </main>
   );
 }

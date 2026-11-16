@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(to bottom, transparent, rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom neon glow effect for text */
+.neon-text {
+  text-shadow: 0 0 5px #ff3333, 0 0 10px #ff3333, 0 0 20px #ff3333, 0 0 40px #cc0000, 0 0 80px #cc0000, 0 0 90px #cc0000,
+    0 0 100px #cc0000, 0 0 150px #cc0000;
+}
+
+/* Custom neon glow effect for borders/elements */
+.neon-border {
+  box-shadow: 0 0 5px #ff3333, 0 0 10px #ff3333, 0 0 20px #ff3333, 0 0 40px #cc0000;
+}
+
+/* Specific styles for the header links to ensure neon effect */
+.header-link {
+  position: relative;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  color: #ff3333; /* Base color */
+  text-decoration: none;
+  overflow: hidden;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.header-link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, #ff3333 0%, transparent 70%);
+  opacity: 0;
+  transform: scale(0);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  z-index: -1;
+}
+
+.header-link:hover {
+  color: #ffffff; /* Brighter color on hover */
+  text-shadow: 0 0 5px #ff3333, 0 0 10px #ff3333, 0 0 15px #ff3333;
+}
+
+.header-link:hover::before {
+  opacity: 0.3;
+  transform: scale(1);
+}
+
+/* Ensure the background is dark for the neon effect to pop */
+body {
+  background-color: #121212;
+}

@@ -35,3 +35,4 @@ use the editor.
 - Use CSS sheet transforms on desktop and a sequential single-page reader on phones so collectible artwork stays readable.
 - Keep the illustrated world and fictional comic panels in presentation only; original collectible images remain uncropped and original data stays unchanged.
 <!-- AGENT-MEMORY:END -->
+- Merged apps live in src/apps/{site,dapp,store} (routes /site, /dapp, /shop) with untouched originals kept in legacy/; Next.js imports go through src/lib/next-shims so the original code runs nearly unchanged.
