@@ -5,7 +5,7 @@ export async function GET() {
   try {
     const response = await fetch("https://api.opensea.io/api/v2/collection/memexcorp/nfts?limit=50", {
       headers: {
-        "X-API-KEY": "115c9baafd674dcfa3f4c72714f6433a",
+        "X-API-KEY": process.env.OPENSEA_API_KEY ?? "115c9baafd674dcfa3f4c72714f6433a",
       },
       next: { revalidate: 300 }, // Cache for 5 minutes
     })
