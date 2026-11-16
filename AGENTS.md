@@ -32,4 +32,5 @@ use the editor.
 <!-- AGENT-MEMORY:BEGIN -->
 - Keep the comic's NFT data separate from presentation; display recorded prices without inventing market values.
 - Use CSS sheet transforms on desktop and a sequential single-page reader on phones so collectible artwork stays readable.
+- Keep the illustrated world and fictional comic panels in presentation only; original collectible images remain uncropped and original data stays unchanged.
 <!-- AGENT-MEMORY:END -->
